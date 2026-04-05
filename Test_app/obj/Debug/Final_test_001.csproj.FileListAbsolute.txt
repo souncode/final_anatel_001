@@ -1,0 +1,95 @@
+D:\Final_001\Test_app\Test_app\bin\Debug\Test_app.exe.config
+D:\Final_001\Test_app\Test_app\bin\Debug\Test_app.exe
+D:\Final_001\Test_app\Test_app\bin\Debug\Test_app.pdb
+D:\Final_001\Test_app\Test_app\obj\Debug\Final_test_001.csproj.AssemblyReference.cache
+D:\Final_001\Test_app\Test_app\obj\Debug\Test_app.exe.config
+D:\Final_001\Test_app\Test_app\obj\Debug\Test_app.Form1.resources
+D:\Final_001\Test_app\Test_app\obj\Debug\Test_app.Properties.Resources.resources
+D:\Final_001\Test_app\Test_app\obj\Debug\Final_test_001.csproj.GenerateResource.cache
+D:\Final_001\Test_app\Test_app\obj\Debug\Final_test_001.csproj.CoreCompileInputs.cache
+D:\Final_001\Test_app\Test_app\obj\Debug\Test_app.exe
+D:\Final_001\Test_app\Test_app\obj\Debug\Test_app.pdb
+D:\Final_001\Test_app\Test_app\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Buffers.dll
+D:\Final_001\Test_app\Test_app\bin\Debug\System.IO.Pipelines.dll
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Memory.dll
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Numerics.Vectors.dll
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Text.Encodings.Web.dll
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Text.Json.dll
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Final_001\Test_app\Test_app\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Buffers.xml
+D:\Final_001\Test_app\Test_app\bin\Debug\System.IO.Pipelines.xml
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Memory.xml
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Numerics.Vectors.xml
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Text.Encodings.Web.xml
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Text.Json.xml
+D:\Final_001\Test_app\Test_app\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Final_001\Test_app\Test_app\obj\Debug\Final_te.458C9177.Up2Date
+D:\Final_001\Test_app\Test_app\obj\Debug\Test_app.FormSpecEditor.resources
+D:\Final_001\Final_001\Test_app\Test_app\obj\Debug\Final_test_001.csproj.AssemblyReference.cache
+D:\Final_001\Final_001\Test_app\Test_app\obj\Debug\Test_app.exe.config
+D:\Final_001\Final_001\Test_app\Test_app\obj\Debug\Test_app.Form1.resources
+D:\Final_001\Final_001\Test_app\Test_app\obj\Debug\Test_app.FormSpecEditor.resources
+D:\Final_001\Final_001\Test_app\Test_app\obj\Debug\Test_app.Properties.Resources.resources
+D:\Final_001\Final_001\Test_app\Test_app\obj\Debug\Final_test_001.csproj.GenerateResource.cache
+D:\Final_001\Final_001\Test_app\Test_app\obj\Debug\Final_test_001.csproj.CoreCompileInputs.cache
+D:\Final_001\Final_001\Test_app\Test_app\obj\Debug\Test_app.exe
+D:\Final_001\Final_001\Test_app\Test_app\obj\Debug\Test_app.pdb
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\Test_app.exe.config
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\Test_app.exe
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\Test_app.pdb
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\S7.Net.dll
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Buffers.dll
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.IO.Pipelines.dll
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Memory.dll
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Numerics.Vectors.dll
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Text.Encodings.Web.dll
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Text.Json.dll
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Buffers.xml
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.IO.Pipelines.xml
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Memory.xml
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Numerics.Vectors.xml
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Text.Encodings.Web.xml
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Text.Json.xml
+D:\Final_001\Final_001\Test_app\Test_app\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Final_001\Final_001\Test_app\Test_app\obj\Debug\Final_te.458C9177.Up2Date
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\Test_app.exe.config
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\Test_app.exe
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\Test_app.pdb
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\S7.Net.dll
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Buffers.dll
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.IO.Pipelines.dll
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Memory.dll
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Numerics.Vectors.dll
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Text.Encodings.Web.dll
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Text.Json.dll
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Buffers.xml
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.IO.Pipelines.xml
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Memory.xml
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Numerics.Vectors.xml
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Text.Encodings.Web.xml
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Text.Json.xml
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\obj\Debug\Final_test_001.csproj.AssemblyReference.cache
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\obj\Debug\Test_app.exe.config
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\obj\Debug\Test_app.Form1.resources
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\obj\Debug\Test_app.FormSpecEditor.resources
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\obj\Debug\Test_app.Properties.Resources.resources
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\obj\Debug\Final_test_001.csproj.GenerateResource.cache
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\obj\Debug\Final_test_001.csproj.CoreCompileInputs.cache
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\obj\Debug\Final_te.458C9177.Up2Date
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\obj\Debug\Test_app.exe
+D:\Final_001 - Copy\Final_001\Test_app\Test_app\obj\Debug\Test_app.pdb
